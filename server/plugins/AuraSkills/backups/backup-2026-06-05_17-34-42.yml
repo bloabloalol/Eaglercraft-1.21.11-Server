@@ -1,0 +1,33 @@
+backup_version: 2
+users:
+    59a3b26a-3928-3c85-a2a5-e698aab7a4f2:
+        skills:
+            auraskills/alchemy: {level: 13, xp: 11679.0}
+            auraskills/mining: {level: 7, xp: 102.11000000000422}
+            auraskills/enchanting: {level: 0, xp: 0.0}
+            auraskills/farming: {level: 0, xp: 58.05}
+            auraskills/fighting: {level: 1, xp: 170.0}
+            auraskills/excavation: {level: 0, xp: 38.2}
+            auraskills/fishing: {level: 0, xp: 0.0}
+            auraskills/agility: {level: 2, xp: 475.64856000000026}
+            auraskills/defense: {level: 1, xp: 116.6191520690918}
+            auraskills/archery: {level: 0, xp: 0.0}
+            auraskills/foraging: {level: 1, xp: 63.199999999999996}
+        mana: 68.0
+        stat_modifiers:
+        - {name: AbilityModifier-WiseEffect, stat: auraskills/wisdom, operation: ADD,
+            value: 10.0}
+    50529707-9ab6-3c5d-b1fe-916ec6e438b9:
+        skills:
+            auraskills/mining: {level: 0, xp: 5.600000000000002}
+            auraskills/alchemy: {level: 0, xp: 0.0}
+            auraskills/enchanting: {level: 0, xp: 0.0}
+            auraskills/farming: {level: 0, xp: 0.0}
+            auraskills/excavation: {level: 0, xp: 98.90000000000006}
+            auraskills/fighting: {level: 0, xp: 31.0}
+            auraskills/fishing: {level: 0, xp: 0.0}
+            auraskills/defense: {level: 0, xp: 35.32232666015625}
+            auraskills/agility: {level: 0, xp: 36.768}
+            auraskills/archery: {level: 0, xp: 0.0}
+            auraskills/foraging: {level: 1, xp: 70.39999999999999}
+        mana: 20.0

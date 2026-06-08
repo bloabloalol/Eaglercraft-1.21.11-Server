@@ -1,0 +1,175 @@
+messages:
+  prefix: "&8[&bStaffUltra&8] &7"
+
+  no-permission: "&cYou do not have permission to use this command."
+  unknown-command: "&cUnknown subcommand. Try /su help."
+  reload: "&aConfiguration reloaded successfully."
+  player-only: "&cThis command can only be executed by players."
+  player-not-found: "&cPlayer not found."
+
+  help:
+    header: "&8&m--------&r &bStaffUltra Help &8&m--------"
+    format: "&b/su %cmd% &7- %desc%"
+
+  vanish:
+    enabled: "&aYou are now invisible."
+    disabled: "&cYou are now visible."
+    other-enabled: "&aYou have hidden &f%player%&a."
+    other-disabled: "&cYou have revealed &f%player%&c."
+
+  staffchat:
+    enabled: "&aStaffChat mode enabled. &7(All your messages will go to SC)"
+    disabled: "&cStaffChat mode disabled."
+    format: "&8[&cSC&8] &c%player%&8: &f%message%"
+
+  staff-mode:
+    enabled: "&aStaff Mode Enabled. &7Items added to hotbar."
+    disabled: "&cStaff Mode Disabled. &7Inventory restored."
+    random-tp-success: "&bRandomTP &8» &7Teleported to &f%player%&7."
+
+  teleport:
+    success: "&aTeleported to &f%player%&a."
+
+  freeze:
+    frozen-staff: "&aYou have frozen &f%player%&a."
+    unfrozen-staff: "&aYou have unfrozen &f%player%&a."
+    unfrozen-target: "&aYou have been unfrozen."
+    cannot-freeze-self: "&cYou cannot freeze yourself."
+    deny-move: "&cYou are frozen and cannot move."
+    deny-chat: "&cYou cannot chat while frozen."
+    deny-interact: "&cYou cannot interact while frozen."
+    quit-alert: "&c&lWARNING! &f%player% &clogged out while frozen!"
+    frozen-target:
+      - "&c&lYOU HAVE BEEN FROZEN!"
+      - "&7Please join our Discord for support."
+      - "&7Do not log out or you will be banned."
+
+  chat-moderation:
+    cleared: "&aChat has been cleared by &f%player%&a."
+    muted: "&c&lGlobal Chat has been silenced by &f%player%&c&l."
+    unmuted: "&a&lGlobal Chat has been enabled by &f%player%&a&l."
+    is-muted-error: "&cThe chat is currently silenced."
+
+  inspection:
+    open-inv: "&aOpening inventory of &f%player%&a."
+    open-ender: "&aOpening Ender Chest of &f%player%&a."
+
+  death-history:
+    inventory-title: "&8Death History: &c%player%"
+    inventory-restored: "&aInventory restored from death point."
+    preview-title: "&8Preview: &c%date%"
+    target-notification: "&eAn admin has restored your death inventory."
+    item-name: "&e%date%"
+    item-lore:
+      - "&7World: &f%world%"
+      - "&7Location: &f%x%, %y%, %z%"
+      - "&7Cause: &c%cause%"
+      - ""
+      - "&bLeft Click &7to preview inventory."
+      - "&6Shift+Left Click &7to restore items."
+    preview-xp:
+      name: "&aExperience Level: &f%level%"
+      lore:
+        - "&7Progress to next level: &f%progress%%"
+
+  alts:
+    check-format: "&7Accounts on IP &b%ip%&7:"
+    check-entry: "&8- &f%player% &7(%status%&7)"
+    check-empty: "&cNo alt accounts found for this IP."
+    join-alert:
+      - "&8&m---------------------------------"
+      - "&c&lSTAFF ALERT: &fPossible Alt Account!"
+      - "&7Player: &f%player%"
+      - "&7Accounts on IP: &f%alts%"
+      - "&8&m---------------------------------"
+
+  punishment:
+    banned-message: "&cYou have been banned permanently.\n&7Reason: &f%reason%\n&7By: &f%staff%"
+    temp-banned-message: "&cYou are banned for &e%time%&c.\n&7Reason: &f%reason%\n&7By: &f%staff%\n&7Expires in: &e%remaining%"
+    kick-message: "&cYou have been kicked.\n&7Reason: &f%reason%\n&7By: &f%staff%"
+
+    ip-banned-join: "&cYou are IP Banned from this server.\n&7Reason: &f%reason%"
+    ip-banned-success: "&aIP &f%ip% &ahas been banned."
+    ip-unbanned-success: "&aIP &f%ip% &ahas been unbanned."
+    ip-not-banned: "&cThat IP is not banned."
+    ip-already-banned: "&cThat IP is already banned."
+
+    broadcast-banip: "&c&lIP-BAN &8» &f%target% &7has been IP-banned by &f%staff%&7."
+    broadcast-pardonip: "&a&lIP-UNBAN &8» &f%ip% &7has been unbanned by &f%staff%&7."
+
+    muted-error: "&cYou are muted for &e%remaining%&c."
+    muted-perm-error: "&cYou are permanently muted."
+
+    player-not-banned: "&cPlayer is not banned."
+    player-already-banned: "&cPlayer is already banned."
+    unban-success: "&aPlayer unbanned successfully."
+
+    player-not-muted: "&cPlayer is not muted."
+    player-already-muted: "&cPlayer is already muted."
+    unmute-success: "&aPlayer unmuted successfully."
+
+    broadcast-ban: "&c&lBAN &8» &f%player% &7has been banned by &f%staff%&7."
+    broadcast-tempban: "&c&lTEMPBAN &8» &f%player% &7banned for &e%time% &7by &f%staff%&7."
+    broadcast-unban: "&a&lUNBAN &8» &f%player% &7has been unbanned by &f%staff%&7."
+    broadcast-kick: "&c&lKICK &8» &f%player% &7was kicked by &f%staff%&7."
+    broadcast-mute: "&c&lMUTE &8» &f%player% &7has been muted by &f%staff%&7."
+    broadcast-tempmute: "&c&lTEMPMUTE &8» &f%player% &7muted for &e%time% &7by &f%staff%&7."
+    broadcast-unmute: "&a&lUNMUTE &8» &f%player% &7has been unmuted by &f%staff%&7."
+
+  punishment-gui:
+    title: "&8Active Punishments"
+    ban-item:
+      name: "&c&lBAN &7- &f%player%"
+      lore:
+        - "&7Reason: &f%reason%"
+        - "&7Staff: &f%staff%"
+        - "&7Type: &c%type%"
+        - "&7Time Left: &e%time%"
+        - ""
+        - "&eClick to Unban"
+    mute-item:
+      name: "&6&lMUTE &7- &f%player%"
+      lore:
+        - "&7Reason: &f%reason%"
+        - "&7Staff: &f%staff%"
+        - "&7Type: &6%type%"
+        - "&7Time Left: &e%time%"
+        - ""
+        - "&eClick to Unmute"
+    empty: "&aNo active punishments found."
+
+  logs:
+    header: "&8&m--------&r &bStaffUltra Logs (Last 20) &8&m--------"
+    empty: "&cNo logs found."
+
+  staff-gui:
+    title: "&8Staff Control Panel"
+
+  cps-settings:
+    alert-message: "&c&lCPS &8» &f%player% &7has exceeded the CPS limit: &c%cps% CPS"
+
+options:
+  persist-on-restart: false
+
+vanish-settings:
+  night-vision: true
+  invisibility-effect: true
+
+freeze-settings:
+  block-chat: true
+  block-commands: true
+  allowed-commands:
+    - "/msg"
+    - "/r"
+    - "/helpop"
+
+alts-settings:
+  notify-on-join: true
+  min-accounts-to-alert: 2
+
+cps-settings:
+  limit: 18
+
+discord-settings:
+  enabled: true
+  webhook-url: "INSERT_URL_HERE"

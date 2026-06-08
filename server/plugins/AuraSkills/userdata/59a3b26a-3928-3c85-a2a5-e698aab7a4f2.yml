@@ -1,0 +1,54 @@
+uuid: 59a3b26a-3928-3c85-a2a5-e698aab7a4f2
+skills:
+  auraskills/archery:
+    level: 100
+    xp: 0.0
+  auraskills/foraging:
+    level: 100
+    xp: 0.0
+  auraskills/alchemy:
+    level: 100
+    xp: 0.0
+  auraskills/mining:
+    level: 100
+    xp: 0.0
+  auraskills/farming:
+    level: 100
+    xp: 0.0
+  auraskills/fighting:
+    level: 100
+    xp: 36030.0
+  auraskills/agility:
+    level: 100
+    xp: 0.0
+  auraskills/defense:
+    level: 100
+    xp: 2167.5
+  auraskills/fishing:
+    level: 100
+    xp: 0.0
+  auraskills/excavation:
+    level: 100
+    xp: 0.0
+  auraskills/enchanting:
+    level: 100
+    xp: 0.0
+mana: 835.9000000000024
+action_bar:
+  idle: true
+stat_modifiers:
+  '0':
+    name: AbilityModifier-EnchantedStrength
+    stat: auraskills/strength
+    operation: ADD
+    value: 60.0
+  '1':
+    name: AbilityModifier-WiseEffect
+    stat: auraskills/wisdom
+    operation: ADD
+    value: 160.0
+ability_data:
+  auraskills/first_strike:
+    counter: 0
+  auraskills/xp_convert:
+    xp: 6.0

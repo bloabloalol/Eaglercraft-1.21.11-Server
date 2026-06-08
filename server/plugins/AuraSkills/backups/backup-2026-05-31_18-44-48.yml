@@ -1,0 +1,16 @@
+backup_version: 2
+users:
+    59a3b26a-3928-3c85-a2a5-e698aab7a4f2:
+        skills:
+            auraskills/archery: {level: 0, xp: 0.0}
+            auraskills/foraging: {level: 0, xp: 59.2}
+            auraskills/alchemy: {level: 0, xp: 0.0}
+            auraskills/mining: {level: 0, xp: 0.0}
+            auraskills/farming: {level: 0, xp: 5.0}
+            auraskills/fighting: {level: 0, xp: 14.0}
+            auraskills/agility: {level: 0, xp: 7.0}
+            auraskills/defense: {level: 0, xp: 0.0}
+            auraskills/fishing: {level: 0, xp: 0.0}
+            auraskills/excavation: {level: 0, xp: 0.7}
+            auraskills/enchanting: {level: 0, xp: 0.0}
+        mana: 20.0

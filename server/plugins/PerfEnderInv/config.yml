@@ -1,0 +1,70 @@
+# get support here: https://discord.gg/VvM6k2eBDa
+
+debug: false
+
+database:
+  type: sqlite
+  mysql:
+    host: 127.0.0.1
+    port: 3306
+    database: minecraft
+    username: root
+    password: "change-me"
+    pool-size: 10
+    min-idle: 2
+    max-lifetime-seconds: 1800
+    connection-timeout-millis: 10000
+    leak-detection-millis: 0
+  sqlite:
+    file: perfenderinv.db
+    pool-size: 8
+    min-idle: 2
+    connection-timeout-millis: 10000
+    leak-detection-millis: 0
+    synchronous: NORMAL
+    journal-mode: WAL
+    cache-size: -2000
+
+# Aliases for /inv and /ec (e.g. /inventory, /i for inv). Restart or /perfenderinv reload to apply.
+command-aliases:
+  inv: [ "inventory", "i" ]
+  ec: [ "enderchest", "echest" ]
+
+# Ender chest rows (1-6). Used when player has no perfenderinv.ec.rows.X permission.
+default-rows: 3
+# If true, OP players use default-rows above (OP otherwise gets all ec.rows.X and thus 6 rows).
+op-uses-default-rows: false
+
+# When true, opening an ender chest block uses the same custom GUI as /ec (rows from permissions).
+replace-vanilla-enderchest-opening: true
+
+# Viewer GUI titles (MiniMessage). Placeholders: {player}, {rows} (ender chest only).
+inventory-viewer-title: "<white>{player}'s Inventory"
+enderchest-viewer-title: "<white>{player}'s Enderchest"
+
+# Per message: chat, actionbar, or both. Message text in messages.yml.
+message-channels:
+  invalid-player:
+    chat: true
+    actionbar: false
+  opened-inventory:
+    chat: true
+    actionbar: false
+  opened-enderchest:
+    chat: true
+    actionbar: false
+  cleared-inventory:
+    chat: true
+    actionbar: false
+  cleared-enderchest:
+    chat: true
+    actionbar: false
+  reload-failed:
+    chat: true
+    actionbar: false
+
+# Do not edit this value
+config-version: 2
+
+update-checker:
+  enabled: true
